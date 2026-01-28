@@ -1,0 +1,24 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Logs
+*.log
+
+# Project artifacts
+teams_signals_cleaned.csv
+debug_azure.py
+E2E_Report.md
+ingestion.log
+
+# VS Code
+.vscode
